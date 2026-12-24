@@ -4,7 +4,7 @@
 
 packages:
   remote_package:
-    url: https://github.com/zembrzycki/zrated-scene-controller
+    url: https://github.com/7p-net/zrated-scene-controller
     ref: main
     files:
       - zrated-base.yaml

@@ -112,7 +112,7 @@ ESPHome cannot read secrets inside a remote package, so `wifi:`, `ota:` and the 
 ```yaml
 packages:
   remote_package:
-    url: https://github.com/zembrzycki/zrated-scene-controller
+    url: https://github.com/7p-net/zrated-scene-controller
     ref: main
     files:
       - zrated-base.yaml
@@ -214,7 +214,7 @@ Set the **Notification Label** and **Notification Message** text entities, then 
 
 ## Album art
 
-Album art works with the [Media Album Art Converter](https://github.com/zembrzycki/convert-media-album-art) Home Assistant integration:
+Album art works with the [Media Album Art Converter](https://github.com/7p-net/convert-media-album-art) Home Assistant integration:
 
 1. The integration converts the current album art to a BMP that the panel can display.
 2. It exposes a sensor with the resolved image URL (set with `esphome_image_url_entity`).
@@ -233,6 +233,6 @@ Provided as-is for personal use. Modify and adapt it as you like.
 
 ## Related projects
 
-- [Media Album Art Converter](https://github.com/zembrzycki/convert-media-album-art): Home Assistant integration for album art conversion
-- [LCD Desk Stand](https://github.com/zembrzycki/waveshare-scene-controller): 3D printable desk stand and enclosure
-- [Z-Rated CrowPanel](https://github.com/zembrzycki/crowpanel): the same dashboard on a 7" ESP32-P4 panel
+- [Media Album Art Converter](https://github.com/7p-net/convert-media-album-art): Home Assistant integration for album art conversion
+- [LCD Desk Stand](https://github.com/7p-net/waveshare-scene-controller): 3D printable desk stand and enclosure
+- [Z-Rated CrowPanel](https://github.com/7p-net/crowpanel): the same dashboard on a 7" ESP32-P4 panel
